@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PILOT TECH | Official Portal Launching Soon</title>
+  <meta name="description" content="PILOT TECH (pilottech.in) is launching its official online platform in 10 days. Contact +91 8001100150 or panelrepairsolution@gmail.com.">
+  <meta name="keywords" content="Pilot Tech, pilottech.in, Electronics, Products, Shyamnagar, 24 Parganas, West Bengal">
+  <meta name="author" content="PILOT - MD IMRAN ALI MOLLA">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pilottech.in/">
+  <meta property="og:title" content="PILOT TECH - Official Portal Launching in 10 Days">
+  <meta property="og:description" content="PILOT TECH (pilottech.in) official platform is launching soon. Official GST Registered Enterprise. Phone: +91 8001100150">
+  <meta property="og:image" content="logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <!-- Google Fonts: Inter & Roboto (Clean & Normal standard fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons for crisp tech icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient 3D Neon Background Glows -->
+  <div class="ambient-glow glow-cyan"></div>
+  <div class="ambient-glow glow-magenta"></div>
+  <div class="ambient-glow glow-purple"></div>
+  <div class="ambient-glow glow-amber"></div>
+
+  <!-- Interactive 3D Canvas Particles -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Main Container -->
+  <div class="page-wrapper">
+
+    <!-- Top Navigation / Brand Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="https://pilottech.in" class="brand-logo-wrap" title="Pilot Tech - pilottech.in">
+          <img src="logo.png" alt="PILOT TECH Logo" class="brand-logo" id="mainLogo">
+        </a>
+        <div class="header-actions">
+          <div class="live-status-pill">
+            <span class="pulse-dot"></span>
+            <span class="status-text">MAINTENANCE IN PROGRESS</span>
+          </div>
+          <a href="tel:+918001100150" class="btn-quick-call" title="Call Emergency Hotline">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>+91 8001100150</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="hero-section">
+      
+      <!-- Top Maintenance Badge -->
+      <div class="maintenance-chip-wrap">
+        <div class="maintenance-chip">
+          <i class="fa-solid fa-rocket"></i>
+          <span>OFFICIAL PORTAL UNDER CONSTRUCTION</span>
+          <span class="version-tag">LAUNCHING SOON</span>
+        </div>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="hero-title">
+        Something Great is Coming to
+        <span class="gradient-text-3d">PILOT TECH</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Our official platform <strong>pilottech.in</strong> is currently under scheduled development. We are setting up our full online catalog and digital services.
+      </p>
+
+      <!-- 3D Countdown Box -->
+      <section class="countdown-container" id="countdownSection" aria-label="10 Day Countdown Timer">
+        <div class="countdown-header">
+          <div class="countdown-tag">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span>ESTIMATED OFFICIAL LAUNCH</span>
+          </div>
+          <div class="countdown-meta" id="countdownTargetText">
+            Target: 10 Days Automated Countdown
+          </div>
+        </div>
+
+        <!-- 3D Countdown Cards Grid -->
+        <div class="countdown-grid">
+          
+          <!-- Days Card -->
+          <div class="countdown-card" data-tilt>
+            <div class="card-inner">
+              <div class="card-glow-overlay"></div>
+              <div class="timer-unit-number" id="daysVal">10</div>
+              <div class="timer-unit-label">
+                <i class="fa-regular fa-calendar"></i> DAYS
+              </div>
+            </div>
+          </div>
+
+          <!-- Hours Card -->
+          <div class="countdown-card" data-tilt>
+            <div class="card-inner">
+              <div class="card-glow-overlay"></div>
+              <div class="timer-unit-number" id="hoursVal">00</div>
+              <div class="timer-unit-label">
+                <i class="fa-regular fa-clock"></i> HOURS
+              </div>
+            </div>
+          </div>
+
+          <!-- Minutes Card -->
+          <div class="countdown-card" data-tilt>
+            <div class="card-inner">
+              <div class="card-glow-overlay"></div>
+              <div class="timer-unit-number" id="minutesVal">00</div>
+              <div class="timer-unit-label">
+                <i class="fa-solid fa-stopwatch"></i> MINUTES
+              </div>
+            </div>
+          </div>
+
+          <!-- Seconds Card -->
+          <div class="countdown-card" data-tilt>
+            <div class="card-inner">
+              <div class="card-glow-overlay"></div>
+              <div class="timer-unit-number seconds-pulse" id="secondsVal">00</div>
+              <div class="timer-unit-label">
+                <i class="fa-solid fa-bolt"></i> SECONDS
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Progress Bar Indicator -->
+        <div class="countdown-progress-wrapper">
+          <div class="progress-info">
+            <span>Launch Preparation Progress</span>
+            <span id="progressPercent">85% Complete</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" id="progressBarFill" style="width: 85%;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Notify Me & Lead Capture Section -->
+      <section class="notify-card-section" data-tilt>
+        <div class="notify-card">
+          <div class="notify-header">
+            <div class="notify-icon-box">
+              <i class="fa-regular fa-bell"></i>
+            </div>
+            <div class="notify-header-content">
+              <h2>Get Notified Instantly Upon Website Launch</h2>
+              <p>Enter your email or phone number to receive early access updates and launch notifications.</p>
+            </div>
+          </div>
+
+          <form id="notifyForm" class="notify-form" onsubmit="handleNotifySubmit(event)">
+            <div class="input-group-3d">
+              <i class="fa-regular fa-envelope input-icon"></i>
+              <input type="text" id="notifyInput" placeholder="Enter your Email or Mobile Number..." required>
+              <button type="submit" class="btn-subscribe" id="submitBtn">
+                <span>Notify Me</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+            <div id="notifyFeedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Verified Business Details & Contact Information -->
+      <section class="business-info-section">
+        <div class="info-card-3d" data-tilt>
+          <div class="info-header">
+            <div class="gov-badge">
+              <i class="fa-solid fa-certificate"></i>
+              <span>GOVERNMENT OF INDIA REGISTERED ENTERPRISE</span>
+            </div>
+            <div class="gstin-pill">
+              <span>GSTIN: <strong>19FPCPM8674A1ZM</strong></span>
+            </div>
+          </div>
+
+          <div class="info-grid">
+            
+            <!-- Item: Phone -->
+            <div class="info-item">
+              <div class="info-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="info-details">
+                <span class="info-label">Direct Hotline / Phone</span>
+                <a href="tel:+918001100150" class="info-value hover-link">+91 8001100150</a>
+                <span class="info-sub">Available Monday – Saturday (10 AM to 8 PM)</span>
+              </div>
+            </div>
+
+            <!-- Item: Email -->
+            <div class="info-item">
+              <div class="info-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="info-details">
+                <span class="info-label">Support &amp; Inquiries Email</span>
+                <a href="mailto:panelrepairsolution@gmail.com" class="info-value hover-link">panelrepairsolution@gmail.com</a>
+                <span class="info-sub">Response within 2-4 business hours</span>
+              </div>
+            </div>
+
+            <!-- Item: Address -->
+            <div class="info-item full-width-item">
+              <div class="info-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="info-details">
+                <span class="info-label">Registered Workshop &amp; Lab Address</span>
+                <p class="info-value address-text">
+                  Building No. 21, Shyamnagar, Shyamnagar, District: South 24 Parganas, West Bengal, PIN Code: 700135, India
+                </p>
+                <div class="legal-tags">
+                  <span class="legal-badge"><i class="fa-solid fa-building"></i> Legal Entity: <strong>MD IMRAN ALI MOLLA</strong></span>
+                  <span class="legal-badge"><i class="fa-solid fa-tag"></i> Trade Name: <strong>PILOT</strong></span>
+                  <span class="legal-badge"><i class="fa-solid fa-globe"></i> Official Domain: <strong>pilottech.in</strong></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="info-footer-actions">
+            <a href="https://maps.google.com/?q=Shyamnagar+South+24+Parganas+700135" target="_blank" rel="noopener" class="btn-location">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>Get Directions to Workshop</span>
+            </a>
+            <button type="button" class="btn-copy-info" onclick="copyContactInfo()">
+              <i class="fa-regular fa-copy"></i>
+              <span id="copyBtnText">Copy Full Contact Details</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <p class="copyright-text">
+          &copy; <span id="currentYear">2026</span> <strong>PILOT TECH</strong> (pilottech.in). All Rights Reserved.
+        </p>
+        <p class="footer-sub">
+          Registration No: 19FPCPM8674A1ZM • Proprietorship of MD IMRAN ALI MOLLA • Shyamnagar, South 24 Parganas, WB 700135
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Sticky WhatsApp Widget -->
+  <aside class="floating-whatsapp-container">
+    <a href="https://wa.me/918001100150?text=Hello%20Pilot%20Tech,%20I%20am%20visiting%20pilottech.in." target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Contact Us on WhatsApp">
+      <div class="whatsapp-wave"></div>
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+    </a>
+  </aside>
+
+  <!-- Toast Notification Container -->
+  <div id="toastNotification" class="toast-container" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
